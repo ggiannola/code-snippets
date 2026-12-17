@@ -48,8 +48,8 @@ Every snippet is plain **ES5**, so it runs on Rhino in any Mirth or OIE version,
 
 [community/diridium](community/diridium) holds 27 snippets from [pacmano1/Mirth-Snippets](https://github.com/pacmano1/Mirth-Snippets)
 by pacmano1 / Diridium Technologies Inc. (MIT, their copyright kept): Epic JWT, encrypted secrets in the Configuration
-Map, SFTP, PDFs, cacerts, backups, SQL Server over TLS and a diagram of the Mirth database schema. Snippets by other
-community members (Tony Germano, Josh McDonald, Nick Rupley and others) are credited and linked there.
+Map, SFTP, PDFs, cacerts, backups, SQL Server over TLS and a diagram of the Mirth database schema. [community/contributors](community/contributors) holds 19 more by Tony Germano, Josh McDonald, Nick Rupley,
+DavidM, Eric Butterfield, carles, jcurry5, bharbhar and joshm, included with their permission and credited.
 
 ## Run the tests
 
@@ -64,4 +64,4 @@ node tests/run.js
 
 ## License
 
-[MIT](LICENSE) © 2026 Giovanni Giannola, except [community/diridium](community/diridium), which is © Diridium Technologies Inc. under its own MIT license. Issues and pull requests are welcome.
+[MIT](LICENSE) © 2026 Giovanni Giannola, except [community/](community), which belongs to its authors: Diridium Technologies Inc. (MIT) and the contributors credited there. Issues and pull requests are welcome.

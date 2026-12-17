@@ -38,29 +38,7 @@ the author asks. See [LICENSE](LICENSE). Thank you, pacmano1, for sharing them w
 | [HAPI_FHIR_example.md](HAPI_FHIR_example.md) | Link to a HAPI FHIR example |
 | [mirth.html](mirth.html) | Diagram of the Mirth PostgreSQL database schema (includes Bootstrap, MIT) |
 
-## By other authors (linked, not copied)
+## By other authors
 
-The upstream LICENSE says that code credited to someone else is under that person's own terms, and asks to contact
-them. Until they agree, these stay in the original repository. Credit goes to their authors:
-
-| Snippet | Author |
-| --- | --- |
-| [createDebugMap.js](https://github.com/pacmano1/Mirth-Snippets/blob/73cb6bfbcb7457495ce03164c0acd6cf75aa5fe6/createDebugMap.js) | Tony Germano (@tonygermano), from a Mirth Slack discussion started by Sean Phalen |
-| [createListofAttachments.js](https://github.com/pacmano1/Mirth-Snippets/blob/73cb6bfbcb7457495ce03164c0acd6cf75aa5fe6/createListofAttachments.js) | Tony Germano |
-| [groupAndSum.js](https://github.com/pacmano1/Mirth-Snippets/blob/73cb6bfbcb7457495ce03164c0acd6cf75aa5fe6/groupAndSum.js) | Tony Germano |
-| [replaceNullsWithEmptyStrings.js](https://github.com/pacmano1/Mirth-Snippets/blob/73cb6bfbcb7457495ce03164c0acd6cf75aa5fe6/replaceNullsWithEmptyStrings.js) | Tony Germano |
-| [ResultSetUtil.js](https://github.com/pacmano1/Mirth-Snippets/blob/73cb6bfbcb7457495ce03164c0acd6cf75aa5fe6/ResultSetUtil.js) | Tony Germano |
-| [select_named_headers_from_sourceMap.js](https://github.com/pacmano1/Mirth-Snippets/blob/73cb6bfbcb7457495ce03164c0acd6cf75aa5fe6/select_named_headers_from_sourceMap.js) | based on original work by Tony Germano |
-| [sftplog.md](https://github.com/pacmano1/Mirth-Snippets/blob/73cb6bfbcb7457495ce03164c0acd6cf75aa5fe6/sftplog.md) | Tony Germano, from a question by Brodie Doman |
-| [DBReadertoCSV.js](https://github.com/pacmano1/Mirth-Snippets/blob/73cb6bfbcb7457495ce03164c0acd6cf75aa5fe6/DBReadertoCSV.js) | Tony Germano and Jon Bartels |
-| [AWS_getSecret.js](https://github.com/pacmano1/Mirth-Snippets/blob/73cb6bfbcb7457495ce03164c0acd6cf75aa5fe6/AWS_getSecret.js) | Josh McDonald |
-| [loginMirthConnectAPI.js](https://github.com/pacmano1/Mirth-Snippets/blob/73cb6bfbcb7457495ce03164c0acd6cf75aa5fe6/loginMirthConnectAPI.js) | joshm (Mirth Slack) |
-| [MirthSSH_4.5.md](https://github.com/pacmano1/Mirth-Snippets/blob/73cb6bfbcb7457495ce03164c0acd6cf75aa5fe6/MirthSSH_4.5.md) | pacmano1, with an example by Josh McDonald and help from Anthony Master |
-| [DBCP2.js](https://github.com/pacmano1/Mirth-Snippets/blob/73cb6bfbcb7457495ce03164c0acd6cf75aa5fe6/DBCP2.js) | DavidM (Mirth Slack) |
-| [executeSharedDBStatement.js](https://github.com/pacmano1/Mirth-Snippets/blob/73cb6bfbcb7457495ce03164c0acd6cf75aa5fe6/executeSharedDBStatement.js) | Eric Butterfield |
-| [getAttachmentsWhenReprorcessing.js](https://github.com/pacmano1/Mirth-Snippets/blob/73cb6bfbcb7457495ce03164c0acd6cf75aa5fe6/getAttachmentsWhenReprorcessing.js) | Nick Rupley |
-| [ActiveMQ_JMS_Listener .js](https://github.com/pacmano1/Mirth-Snippets/blob/73cb6bfbcb7457495ce03164c0acd6cf75aa5fe6/ActiveMQ_JMS_Listener%20.js) | carles (Mirth Forums) |
-| [ActiveMQ_JMS_Sender.js](https://github.com/pacmano1/Mirth-Snippets/blob/73cb6bfbcb7457495ce03164c0acd6cf75aa5fe6/ActiveMQ_JMS_Sender.js) | carles (Mirth Forums) |
-| [JWTviaJose4jlib.js](https://github.com/pacmano1/Mirth-Snippets/blob/73cb6bfbcb7457495ce03164c0acd6cf75aa5fe6/JWTviaJose4jlib.js) | jcurry5 (GitHub Discussions) |
-| [JWTviaJS.js](https://github.com/pacmano1/Mirth-Snippets/blob/73cb6bfbcb7457495ce03164c0acd6cf75aa5fe6/JWTviaJS.js) | bharbhar (GitHub Discussions) |
-| [mergepdfs.js](https://github.com/pacmano1/Mirth-Snippets/blob/73cb6bfbcb7457495ce03164c0acd6cf75aa5fe6/mergepdfs.js) | a StackOverflow answer (CC BY-SA) |
+Snippets by other community members (Tony Germano, Josh McDonald, Nick Rupley, carles and others) are in
+[../contributors](../contributors), included with their permission and credited there.
