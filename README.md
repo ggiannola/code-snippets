@@ -44,6 +44,13 @@ Every snippet is plain **ES5**, so it runs on Rhino in any Mirth or OIE version,
 | --- | --- |
 | [message-stats-postgres.sql](mirth/sql/message-stats-postgres.sql) | Local channel ids, messages and errors per hour, slowest messages end to end, queue depth per destination, latest errors with their text. |
 
+## Community snippets
+
+[community/diridium](community/diridium) holds 27 snippets from [pacmano1/Mirth-Snippets](https://github.com/pacmano1/Mirth-Snippets)
+by pacmano1 / Diridium Technologies Inc. (MIT, their copyright kept): Epic JWT, encrypted secrets in the Configuration
+Map, SFTP, PDFs, cacerts, backups, SQL Server over TLS and a diagram of the Mirth database schema. Snippets by other
+community members (Tony Germano, Josh McDonald, Nick Rupley and others) are credited and linked there.
+
 ## Run the tests
 
 ```bash
@@ -57,4 +64,4 @@ node tests/run.js
 
 ## License
 
-[MIT](LICENSE) © 2026 Giovanni Giannola. Issues and pull requests are welcome.
+[MIT](LICENSE) © 2026 Giovanni Giannola, except [community/diridium](community/diridium), which is © Diridium Technologies Inc. under its own MIT license. Issues and pull requests are welcome.
